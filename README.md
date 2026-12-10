@@ -5,7 +5,7 @@
 
 - Asignatura: Desarrollo Basado en Plataformas
 - Periodo: 2026
-- Paralelo: [Colocar paralelo]
+- Paralelo: [A]
 
 ## Integrantes
 
