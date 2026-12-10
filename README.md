@@ -5,12 +5,12 @@
 
 - Asignatura: Desarrollo Basado en Plataformas
 - Periodo: 2026
-- Paralelo: [A]
+- Paralelo: A
 
 ## Integrantes
 
 1. Michelle Monserrate Alonso Acosta
-   - GitHub: [Colocar tu usuario]
+   - GitHub: malonso6349-a
 
 2. [Nombre completo del compañero]
    - GitHub: [Usuario del compañero]
