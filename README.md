@@ -12,8 +12,8 @@
 1. Michelle Monserrate Alonso Acosta
    - GitHub: malonso6349-a
 
-2. [Nombre completo del compañero]
-   - GitHub: [Usuario del compañero]
+2. Miguel Angel Gorozabel Mendoa 
+   - GitHub: mgorozabel0799-cpu
 
 ## Proyectos
 
